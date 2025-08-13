@@ -1,12 +1,45 @@
-# React + Vite
+# 🍽️ Recipe Book
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Recipe Book** is a full-featured web application where users can **log in**, **share their favorite recipes**, **like recipes from others**, and **manage their own recipes**. It’s a platform designed for food lovers to connect, discover, and inspire each other through cooking.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## Expanding the ESLint configuration
+### 🔐 User Authentication
+- Secure **user login and registration** system.
+- Only registered users can add, edit, or delete recipes.
+- Passwords are stored securely (hashed).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 📜 Recipe Management
+- **Add Recipe**: Share your recipe with a title, description, ingredients, steps, and an image.
+- **Edit Recipe**: Update your own recipes anytime.
+- **Delete Recipe**: Remove your recipes if you no longer wish to share them.
+- **My Recipes**: View all the recipes you have personally added.
+
+### ❤️ Recipe Interactions
+- **Like Recipes**: Show appreciation for recipes added by others.
+- **Unlike Recipes**: Remove a like if you change your mind.
+- Likes count is displayed on each recipe.
+
+### 📂 Recipe Browsing
+- View all recipes posted by other users.
+- Search or filter recipes (if implemented).
+- See who posted each recipe.
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer         | Technology Used |
+|---------------|-----------------|
+| **Frontend**  | React.js 
+| **Backend**   | Node.js with Express.js
+| **Database**  | MongoDB
+| **Auth**      | JWT-based authentication
+| **Hosting**   | Vercel | Firebase Hosting
+
+---
+
+## 📂 Folder Structure
+
